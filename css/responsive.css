@@ -1,0 +1,111 @@
+@media (max-width:768px){
+
+main{
+
+    padding:20px;
+
+}
+
+.hero img{
+
+    height:250px;
+
+}
+
+.overlay{
+
+    left:20px;
+    bottom:20px;
+
+}
+
+.overlay h1{
+
+    font-size:1.4rem;
+
+}
+
+.destacados{
+
+    grid-template-columns:1fr;
+
+}
+
+.artists{
+
+    grid-template-columns:1fr;
+
+}
+
+.artists-grid{
+    grid-template-columns:1fr;
+    }
+
+.artist-card{
+    min-height:100px;
+    }
+
+.artist-card img{
+    width:110px;
+    height:90px;
+    }
+
+.artist-info{
+    padding:12px;
+    }
+
+.artist-info h3{
+    font-size:1.2rem;
+    margin-bottom:10px;
+}
+
+.news-card {
+    flex: 0 0 100%;
+}
+
+.carousel-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+}
+
+.small-card{
+
+    flex-direction:column;
+
+}
+
+.small-card img{
+
+    width:100%;
+
+}
+
+footer{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+/* AGENDA*/
+    
+.article-container{
+    grid-template-columns:1fr;
+    padding:20px;
+}
+
+.playlist{
+    order:-1;
+    position:static;
+}
+
+.news-article{
+    padding:20px;
+}
+
+.news-article h1{
+    font-size:1.8rem;
+}
+}
